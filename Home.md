@@ -7,7 +7,7 @@ TS-Loading is a highly customizable and interactive loading screen resource for 
 ## 📖 Table of Contents
 
 * [Installation](#installation)
-* [Configuration](#configuration)
+* [Configuration](#⚙️ Configuration)
 * [Customization](#customization)
 * [Dynamic Content Setup](#dynamic-content-setup)
 * [Troubleshooting](#troubleshooting)
