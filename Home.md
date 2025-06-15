@@ -6,13 +6,11 @@ TS-Loading is a highly customizable and interactive loading screen resource for 
 
 ## 📖 Table of Contents
 
-* [Installation](https://github.com/antisocialrider/ts-loading/wiki/%F0%9F%9A%80-Installation)
 * [Configuration](https://github.com/antisocialrider/ts-loading/wiki/%E2%9A%99%EF%B8%8F-Configuration)
-* [Customization](#customization)
-* [Dynamic Content Setup](#dynamic-content-setup)
-* [Troubleshooting](#troubleshooting)
-* [Features Overview](#features-overview)
-* [Credits & License](#credits-license)
+* [Customization](https://github.com/antisocialrider/ts-loading/wiki/%F0%9F%8E%A8-Customization)
+* [Dynamic Content Setup](https://github.com/antisocialrider/ts-loading/wiki/%F0%9F%92%AB-Dynamic-Content-Setup)
+* [Installation](https://github.com/antisocialrider/ts-loading/wiki/%F0%9F%9A%80-Installation)
+* [Troubleshooting](https://github.com/antisocialrider/ts-loading/wiki/%F0%9F%9B%A0%EF%B8%8F-Troubleshooting)
 
 ---
 
