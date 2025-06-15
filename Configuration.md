@@ -1,6 +1,4 @@
-## ⚙️ Configuration (`config.lua`)
-
-The `config.lua` file is your primary point for customizing the loading screen's behavior and content.
+The `config.lua` file is your primary point for customizing the loading screen's behaviour and content.
 
 ```lua
 Config = Config or {}
