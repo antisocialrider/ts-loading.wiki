@@ -1,5 +1,9 @@
 # TS-Loading - A Feature-Rich FiveM Loading Screen
 
+TS-Loading is a highly customizable and interactive loading screen resource for FiveM, designed to enhance the player's waiting experience. It features dynamic audio visualization, themeable UI, customizable information panels, and integrates with external services like Discord for a live content experience.
+
+---
+
 ## 📖 Table of Contents
 
 * [Installation](#installation)
@@ -11,8 +15,6 @@
 * [Credits & License](#credits-license)
 
 ---
-
-TS-Loading is a highly customizable and interactive loading screen resource for FiveM, designed to enhance the player's waiting experience. It features dynamic audio visualization, themeable UI, customizable information panels, and integrates with external services like Discord for a live content experience.
 
 ## ✨ Features
 
