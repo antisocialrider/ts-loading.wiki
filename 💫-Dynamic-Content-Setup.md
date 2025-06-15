@@ -1,5 +1,3 @@
-# Dynamic Content Setup
-
 The Dynamic Content Panel (located on the top-left of the loading screen) provides live, interactive information pulled from various sources. Its visibility can be toggled via the main settings menu.
 
 ## Latest Announcements (Discord Integration)
